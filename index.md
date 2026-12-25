@@ -16,23 +16,20 @@ closed or not in use**. This happens on your phone. The app doesn't keep a histo
 - Your settings
 - The state you were last in, and a few details used to detect drives
 - How many drives, driving days and camera warnings there have been (just the counts), to show you and to know when to offer automatic start
-- Saved pieces of the map, and speed limits of areas you drove through (kept for about 30 days), so they don't have to be
-  downloaded again
+- Saved pieces of the map, so they don't have to be downloaded again
 
 If you use Android's backup, your settings and these counts may be included in the backup in your Google account.
 
-## What's sent to other services
+## What's sent to another service
 
-These requests are encrypted on the way. Like any website, each service also sees your internet (IP) address.
+These requests are encrypted on the way. Like any website, the service also sees your internet (IP) address.
 
 | Service | What it gets | Why |
 |---|---|---|
 | [OpenFreeMap](https://openfreemap.org) | Which areas of the map you view | To draw the map |
-| [Overpass](https://overpass-api.de) (OpenStreetMap) | Which squares of the map, about 1.4 miles wide, you drive through | To show the road's speed limit |
 
-Speed limits are only looked up while the map or dashboard is
-on screen and you're moving; turn that off with "Road speed limit" in Settings > Map. These services have their own privacy rules, and the
-developer doesn't control how long they keep requests.
+Camera locations and speed limits are part of the app, so they aren't looked up online. OpenFreeMap has its own privacy
+rules, and the developer doesn't control how long it keeps requests.
 
 The Directions button opens your own map app, such as Google Maps or Waze. DriveBetter doesn't tell it where you are or where
 you're going. What you do there is covered by that app's privacy policy.
